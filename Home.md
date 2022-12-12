@@ -6,7 +6,9 @@ Welcome to the lybLiveViewPager wiki!
 
 ## 二、实现方法
 
-重写ViewPager，在onInterceptTouchEvent方法中对事件进行拦截
+1、重写ViewPager，在onInterceptTouchEvent方法中对事件进行拦截
+
+2、如果发现检测不到ACTION_MOVE事件，则Fragment的布局中，将父容器增加为可点击，否则事件会被子类消费掉。
 
 
 public class LybLiveViewPager extends ViewPager {
